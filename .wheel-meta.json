@@ -1,0 +1,18 @@
+{
+  "wheel_id": 107,
+  "structure": "umbrella",
+  "slug": "bendigohomeloanbroker-105",
+  "project": "refinancing-bendigo-costs-b-105",
+  "parent_t1_ref": "bendigohomeloanbroker-002",
+  "node_role": "feeder",
+  "money_target": "bendigohomeloanbroker.com.au",
+  "primary_kw": "refinancing bendigo costs",
+  "intended_url": "https://aumedia.neocities.org/refinancing-bendigo-costs-b-105/index.html",
+  "links": [
+    {
+      "target_url": "https://refinancing-bendigo-b-151.s3.ap-southeast-2.amazonaws.com/index.html",
+      "anchor": "refinancing bendigo",
+      "rel": "follow"
+    }
+  ]
+}
